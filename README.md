@@ -2,7 +2,7 @@
 
 A real-time streaming data pipeline tracking live HSL (Helsinki) public transit vehicles — ingesting a public MQTT feed, processing it through Kafka and Spark Structured Streaming, and serving live results through a FastAPI endpoint with an interactive map.
 
-**Live demo:** https://your-app-name.onrender.com
+**Live demo:** (https://hsltransitmonitor.onrender.com/)
 *(free tier — first load after inactivity may take 30–60s to wake up)*
 
 ## Architecture
