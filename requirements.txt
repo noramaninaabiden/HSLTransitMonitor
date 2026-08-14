@@ -1,0 +1,5 @@
+paho-mqtt
+kafka-python
+fastapi
+uvicorn
+google-cloud-bigquery
