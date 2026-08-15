@@ -5,8 +5,7 @@ A real-time streaming data pipeline tracking live HSL (Helsinki) public transit 
 **Live demo:** (https://hsltransitmonitor.onrender.com/)
 *(free tier — first load after inactivity may take 30–60s to wake up)*
 
-![Uploading Recording2026-08-15145732-ezgif.com-optimize(1).gif…]()
-
+<img width="929" height="459" alt="HSLTransitMonitor.gif" src="https://github.com/user-attachments/assets/c09f7037-1727-4fb8-918a-012716c4744d" />
 
 ## Architecture
 
